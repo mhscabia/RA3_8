@@ -1,0 +1,174 @@
+[
+    {
+        "type": "EXPRESSAO",
+        "value": "+",
+        "children": [
+            {
+                "type": "NUMERO",
+                "value": "5",
+                "children": []
+            },
+            {
+                "type": "NUMERO",
+                "value": "3",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "MEM_STORE_COMMAND",
+        "value": "M1",
+        "children": [
+            {
+                "type": "NUMERO",
+                "value": "10.5",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "EXPRESSAO",
+        "value": "*",
+        "children": [
+            {
+                "type": "MEMORIA",
+                "value": "M1",
+                "children": []
+            },
+            {
+                "type": "NUMERO",
+                "value": "2",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "EXPRESSAO",
+        "value": "+",
+        "children": [
+            {
+                "type": "EXPRESSAO",
+                "value": "/",
+                "children": [
+                    {
+                        "type": "NUMERO",
+                        "value": "8",
+                        "children": []
+                    },
+                    {
+                        "type": "NUMERO",
+                        "value": "2",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "type": "NUMERO",
+                "value": "3",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "EXPRESSAO",
+        "value": "%",
+        "children": [
+            {
+                "type": "NUMERO",
+                "value": "15",
+                "children": []
+            },
+            {
+                "type": "NUMERO",
+                "value": "5",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "EXPRESSAO",
+        "value": "^",
+        "children": [
+            {
+                "type": "NUMERO",
+                "value": "2",
+                "children": []
+            },
+            {
+                "type": "NUMERO",
+                "value": "3",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "EXPRESSAO",
+        "value": ">",
+        "children": [
+            {
+                "type": "NUMERO",
+                "value": "10",
+                "children": []
+            },
+            {
+                "type": "NUMERO",
+                "value": "5",
+                "children": []
+            }
+        ]
+    },
+    {
+        "type": "IF",
+        "value": "",
+        "children": [
+            {
+                "type": "EXPRESSAO",
+                "value": ">",
+                "children": [
+                    {
+                        "type": "NUMERO",
+                        "value": "10",
+                        "children": []
+                    },
+                    {
+                        "type": "NUMERO",
+                        "value": "5",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "type": "EXPRESSAO",
+                "value": "+",
+                "children": [
+                    {
+                        "type": "NUMERO",
+                        "value": "5",
+                        "children": []
+                    },
+                    {
+                        "type": "NUMERO",
+                        "value": "3",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "type": "EXPRESSAO",
+                "value": "-",
+                "children": [
+                    {
+                        "type": "NUMERO",
+                        "value": "5",
+                        "children": []
+                    },
+                    {
+                        "type": "NUMERO",
+                        "value": "3",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]
